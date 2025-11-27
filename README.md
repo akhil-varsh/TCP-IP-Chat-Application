@@ -197,10 +197,6 @@ client = ChatClient(host='192.168.1.100', port=8080)  # Connect to specific IP a
    - Check that the IP address and port are correct
    - Verify firewall settings
 
-3. **Messages not appearing**
-   - Check network connectivity
-   - Ensure all clients are connected to the same server
-   - Try restarting the client
 
 ### Testing Locally
 1. Start the server in one terminal
